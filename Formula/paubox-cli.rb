@@ -1,8 +1,8 @@
 class PauboxCli < Formula
   desc "Official CLI for the Paubox HIPAA-compliant email API"
   homepage "https://github.com/Paubox/paubox-cli"
-  url "https://registry.npmjs.org/paubox-cli/-/paubox-cli-2.2.0.tgz"
-  sha256 "477bf8e7f8879b48d1d6da342cd3faff9e78c2fe28a043cf48da6a26e1df6894"
+  url "https://registry.npmjs.org/paubox-cli/-/paubox-cli-2.3.0.tgz"
+  sha256 "c5657b494d2d0baed245bef7bab6e1e51c3f8acedc27a9a53a8296f59574fb1d"
   license "Apache-2.0"
 
   depends_on "node"
